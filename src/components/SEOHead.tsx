@@ -50,11 +50,11 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   const metaDescription = description || defaultDescription;
   const metaKeywords = keywords || defaultKeywords;
   const currentPath = canonicalPath || location.pathname;
-  const canonicalUrl = `https://zivaspa.online${currentPath === '/' ? '' : currentPath}`;
+  const canonicalUrl = `https://www.zivaspa.online${currentPath === '/' ? '/' : currentPath}`;
 
   const absoluteOgImage = ogImage.startsWith('http')
     ? ogImage
-    : `https://zivaspa.online${ogImage.startsWith('/') ? '' : '/'}${ogImage}`;
+    : `https://www.zivaspa.online${ogImage.startsWith('/') ? '' : '/'}${ogImage}`;
 
   useEffect(() => {
     // 1. Update Document Title
@@ -125,7 +125,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
         '@type': 'ListItem',
         'position': idx + 1,
         'name': bc.name,
-        'item': bc.item.startsWith('http') ? bc.item : `https://zivaspa.online${bc.item}`,
+        'item': bc.item.startsWith('http') ? bc.item : `https://www.zivaspa.online${bc.item}`,
       })),
     } : null;
 
@@ -135,17 +135,17 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       '@graph': [
         {
           '@type': ['DaySpa', 'HealthAndBeautyBusiness', 'LocalBusiness'],
-          '@id': 'https://zivaspa.online/#localbusiness',
+          '@id': 'https://www.zivaspa.online/#localbusiness',
           name: 'Ziva Spa',
           alternateName: ['Ziva Spa Karol Bagh', 'Ziva Spa New Delhi', 'Ziva Luxury Wellness Sanctuary'],
           image: [
-            'https://zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg',
-            'https://zivaspa.online/images/spa_interior_reception_1794307114314.jpg',
-            'https://zivaspa.online/images/couple_spa_suite_1794307113115.jpg',
-            'https://zivaspa.online/ziva_spa_logo.jpg',
+            'https://www.zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg',
+            'https://www.zivaspa.online/images/spa_interior_reception_1794307114314.jpg',
+            'https://www.zivaspa.online/images/couple_spa_suite_1794307113115.jpg',
+            'https://www.zivaspa.online/ziva_spa_logo.jpg',
           ],
-          logo: 'https://zivaspa.online/ziva_spa_logo.jpg',
-          url: 'https://zivaspa.online/',
+          logo: 'https://www.zivaspa.online/ziva_spa_logo.jpg',
+          url: 'https://www.zivaspa.online/',
           telephone: '+919661207931',
           priceRange: '₹₹₹',
           description: metaDescription,
@@ -195,12 +195,12 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
         },
         {
           '@type': 'WebSite',
-          '@id': 'https://zivaspa.online/#website',
-          url: 'https://zivaspa.online/',
+          '@id': 'https://www.zivaspa.online/#website',
+          url: 'https://www.zivaspa.online/',
           name: 'Ziva Spa',
           description: 'Luxury Spa and Wellness Sanctuary in Karol Bagh, New Delhi',
           publisher: {
-            '@id': 'https://zivaspa.online/#localbusiness',
+            '@id': 'https://www.zivaspa.online/#localbusiness',
           },
         },
         {
@@ -210,7 +210,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
           name: fullTitle,
           description: metaDescription,
           isPartOf: {
-            '@id': 'https://zivaspa.online/#website',
+            '@id': 'https://www.zivaspa.online/#website',
           },
           ...(breadcrumbSchema ? { breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` } } : {}),
         },

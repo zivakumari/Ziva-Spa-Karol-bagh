@@ -35,7 +35,7 @@ export const PrivacyPolicyPage: React.FC = () => {
           <section className="space-y-3">
             <h2 className="font-serif text-xl font-bold text-[#1C1917]">1. Commitment to Guest Confidentiality</h2>
             <p>
-              At <strong>ZIVA SPA</strong> ("we", "our", or "the Sanctuary"), safeguarding your personal and sensitive health information is paramount. This Privacy Policy outlines how we collect, utilize, and protect your data when you visit our website (zivaspa.online), book an appointment, or utilize therapies at our physical sanctuary located at {BUSINESS_INFO.address}.
+              At <strong>ZIVA SPA</strong> ("we", "our", or "the Sanctuary"), safeguarding your personal and sensitive health information is paramount. This Privacy Policy outlines how we collect, utilize, and protect your data when you visit our website (www.zivaspa.online), book an appointment, or utilize therapies at our physical sanctuary located at {BUSINESS_INFO.address}.
             </p>
           </section>
 

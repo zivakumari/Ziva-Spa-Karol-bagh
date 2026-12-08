@@ -17,16 +17,16 @@ export const ServiceDetailPage: React.FC = () => {
     '@graph': [
       {
         '@type': 'Service',
-        '@id': `https://zivaspa.online/services/${service.id}#service`,
+        '@id': `https://www.zivaspa.online/services/${service.id}#service`,
         serviceType: service.name,
         name: `${service.name} in Karol Bagh, New Delhi`,
         description: service.fullDesc,
-        image: `https://zivaspa.online${service.image}`,
+        image: `https://www.zivaspa.online${service.image}`,
         provider: {
           '@type': ['DaySpa', 'LocalBusiness'],
-          '@id': 'https://zivaspa.online/#localbusiness',
+          '@id': 'https://www.zivaspa.online/#localbusiness',
           name: BUSINESS_INFO.name,
-          url: 'https://zivaspa.online/',
+          url: 'https://www.zivaspa.online/',
           telephone: '+919661207931',
           address: {
             '@type': 'PostalAddress',
@@ -47,16 +47,16 @@ export const ServiceDetailPage: React.FC = () => {
           priceCurrency: 'INR',
           availability: 'https://schema.org/InStock',
           validFrom: '2026-01-01',
-          url: `https://zivaspa.online/services/${service.id}`,
+          url: `https://www.zivaspa.online/services/${service.id}`,
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': `https://zivaspa.online/services/${service.id}#breadcrumb`,
+        '@id': `https://www.zivaspa.online/services/${service.id}#breadcrumb`,
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://zivaspa.online/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://zivaspa.online/services' },
-          { '@type': 'ListItem', position: 3, name: service.name, item: `https://zivaspa.online/services/${service.id}` },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zivaspa.online/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.zivaspa.online/services' },
+          { '@type': 'ListItem', position: 3, name: service.name, item: `https://www.zivaspa.online/services/${service.id}` },
         ],
       },
     ],

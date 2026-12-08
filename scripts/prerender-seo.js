@@ -131,8 +131,8 @@ const staticRoutes = [
     description: 'Browse luxury spa and massage services in Karol Bagh at Ziva Spa. Swedish, Deep Tissue, Hot Stone, Balinese, Turkish Hamam scrubs & private couple suites.',
     keywords: 'spa services in Karol Bagh, massage in Karol Bagh, spa menu New Delhi, body scrub Karol Bagh, couple spa New Delhi, best spa in Karol Bagh',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Services', item: 'https://zivaspa.online/services' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Services', item: 'https://www.zivaspa.online/services' },
     ],
   },
   {
@@ -141,8 +141,8 @@ const staticRoutes = [
     description: 'Experience certified massage in Karol Bagh, New Delhi at Ziva Spa. Master Swedish, Deep Tissue, Hot Stone, Balinese, and Ayurvedic Potli massages with organic oils.',
     keywords: 'Massage in Karol Bagh, massage in Karol Bagh New Delhi, Swedish massage Karol Bagh, deep tissue massage New Delhi, hot stone therapy Karol Bagh, Balinese massage Delhi, best spa in Karol Bagh',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Massage Therapy', item: 'https://zivaspa.online/massage-therapy' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Massage Therapy', item: 'https://www.zivaspa.online/massage-therapy' },
     ],
   },
   {
@@ -151,8 +151,8 @@ const staticRoutes = [
     description: 'Rejuvenate with royal Turkish Hamam polishes, Himalayan salt scrubs, and volcanic clay detox wraps at Ziva Spa, Karol Bagh, New Delhi.',
     keywords: 'body spa in Karol Bagh, body scrub Karol Bagh, Turkish Hamam Delhi, Himalayan salt scrub New Delhi, wellness spa Karol Bagh, Ziva Spa',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Body Spa Treatments', item: 'https://zivaspa.online/body-spa-treatments' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Body Spa Treatments', item: 'https://www.zivaspa.online/body-spa-treatments' },
     ],
   },
   {
@@ -161,8 +161,8 @@ const staticRoutes = [
     description: 'Book romantic private couple spa suites in Karol Bagh at Ziva Spa. Side-by-side synchronized massages, rose petal Jacuzzi hydrotherapy, and candlelit ambiance.',
     keywords: 'couple spa in Karol Bagh, couple massage Karol Bagh, couple spa New Delhi, private jacuzzi spa Delhi, couple spa near Gaffar Market, Ziva Spa',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Couple Spa Suites', item: 'https://zivaspa.online/couple-spa' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Couple Spa Suites', item: 'https://www.zivaspa.online/couple-spa' },
     ],
   },
   {
@@ -171,8 +171,8 @@ const staticRoutes = [
     description: 'Indulge in half-day and full-day wellness packages at Ziva Spa Karol Bagh. Rebirth rituals, executive stress recovery, and royal bridal radiance journeys.',
     keywords: 'luxury spa packages New Delhi, spa packages in Karol Bagh, full day spa Karol Bagh, bridal spa package New Delhi, executive spa Delhi, Ziva Spa',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Luxury Packages', item: 'https://zivaspa.online/luxury-packages' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Luxury Packages', item: 'https://www.zivaspa.online/luxury-packages' },
     ],
   },
   {
@@ -181,8 +181,8 @@ const staticRoutes = [
     description: 'Learn about Ziva Spa in Karol Bagh, New Delhi. Certified anatomy therapists, pure organic botanicals from Kerala, private couple jacuzzi suites, and our wellness heritage.',
     keywords: 'about Ziva Spa, spa in Karol Bagh, best spa in Karol Bagh, certified massage therapists Karol Bagh, luxury wellness New Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'About Us', item: 'https://zivaspa.online/about' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'About Us', item: 'https://www.zivaspa.online/about' },
     ],
   },
   {
@@ -191,8 +191,8 @@ const staticRoutes = [
     description: 'Visit Ziva Spa at 3rd Floor, 10189/92, Arya Samaj Road, Opposite Gaffar Market, Block 14, WEA, Karol Bagh, New Delhi – 110005. Phone: +91 9661207931, WhatsApp chat, and Google Maps GPS directions.',
     keywords: 'contact Ziva Spa, spa address Karol Bagh New Delhi, spa near Gaffar Market phone number, spa near Arya Samaj Road, directions to Ziva Spa Karol Bagh',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Contact', item: 'https://zivaspa.online/contact' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Contact', item: 'https://www.zivaspa.online/contact' },
     ],
   },
   {
@@ -201,8 +201,8 @@ const staticRoutes = [
     description: 'View photos of Ziva Spa on Arya Samaj Road, Karol Bagh, New Delhi. Explore our luxury interiors, private couple jacuzzi suites, and serene treatment rooms.',
     keywords: 'Ziva Spa photos, spa in Karol Bagh images, luxury couple suite photos Delhi, spa interior Karol Bagh, massage rooms New Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Gallery', item: 'https://zivaspa.online/gallery' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Gallery', item: 'https://www.zivaspa.online/gallery' },
     ],
   },
   {
@@ -211,8 +211,8 @@ const staticRoutes = [
     description: 'Read guest reviews and experiences for Ziva Spa in Karol Bagh, New Delhi. Discover feedback on our therapeutic massages, couple suites, and wellness rituals.',
     keywords: 'Ziva Spa reviews, spa in Karol Bagh reviews, best spa in Karol Bagh feedback, customer testimonials, couple spa reviews Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Reviews', item: 'https://zivaspa.online/reviews' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Reviews', item: 'https://www.zivaspa.online/reviews' },
     ],
   },
   {
@@ -221,8 +221,8 @@ const staticRoutes = [
     description: 'Exclusive wellness offers and promo codes at Ziva Spa Karol Bagh, New Delhi. Enjoy welcome discounts, weekday specials, and private couple spa packages.',
     keywords: 'spa offers in Karol Bagh, spa discounts Karol Bagh, Ziva Spa promo code, couple spa offers Delhi, massage deals New Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Special Offers', item: 'https://zivaspa.online/offers' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Special Offers', item: 'https://www.zivaspa.online/offers' },
     ],
   },
   {
@@ -231,8 +231,8 @@ const staticRoutes = [
     description: 'Schedule your massage or spa therapy at Ziva Spa on Arya Samaj Road, Karol Bagh, New Delhi. Select your preferred date, time slot, and treatment with instant booking.',
     keywords: 'book spa appointment Karol Bagh, spa booking New Delhi, reserve massage Karol Bagh, Ziva Spa booking, couple spa booking Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Book Appointment', item: 'https://zivaspa.online/booking' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Book Appointment', item: 'https://www.zivaspa.online/booking' },
     ],
   },
   {
@@ -241,8 +241,8 @@ const staticRoutes = [
     description: 'Frequently asked questions about Ziva Spa in Karol Bagh, New Delhi. Details on 24/7 hours, appointments, parking on Arya Samaj Road, and massage etiquette.',
     keywords: 'Ziva Spa FAQ, spa in Karol Bagh questions, Karol Bagh spa parking, spa etiquette New Delhi, 24/7 spa booking Delhi',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'FAQ', item: 'https://zivaspa.online/faq' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'FAQ', item: 'https://www.zivaspa.online/faq' },
     ],
   },
   {
@@ -251,8 +251,8 @@ const staticRoutes = [
     description: 'Privacy guidelines and guest confidentiality standards for Ziva Spa in Karol Bagh, New Delhi.',
     keywords: 'Ziva Spa privacy policy, guest confidentiality, Karol Bagh spa',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Privacy Policy', item: 'https://zivaspa.online/privacy-policy' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Privacy Policy', item: 'https://www.zivaspa.online/privacy-policy' },
     ],
   },
   {
@@ -261,8 +261,8 @@ const staticRoutes = [
     description: 'Official sanctuary policies, arrival etiquette, and appointment cancellation terms for Ziva Spa in Karol Bagh, New Delhi.',
     keywords: 'Ziva Spa terms and conditions, spa cancellation policy, arrival etiquette Karol Bagh',
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Terms & Conditions', item: 'https://zivaspa.online/terms-conditions' },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Terms & Conditions', item: 'https://www.zivaspa.online/terms-conditions' },
     ],
   },
 ];
@@ -277,9 +277,9 @@ services.forEach((service) => {
     ogImage: service.image,
     serviceData: service,
     breadcrumbs: [
-      { name: 'Home', item: 'https://zivaspa.online/' },
-      { name: 'Services', item: 'https://zivaspa.online/services' },
-      { name: service.name, item: `https://zivaspa.online/services/${service.id}` },
+      { name: 'Home', item: 'https://www.zivaspa.online/' },
+      { name: 'Services', item: 'https://www.zivaspa.online/services' },
+      { name: service.name, item: `https://www.zivaspa.online/services/${service.id}` },
     ],
   });
 });
@@ -294,10 +294,10 @@ staticRoutes.forEach((route) => {
     fs.mkdirSync(targetDir, { recursive: true });
   }
 
-  const canonicalUrl = `https://zivaspa.online${route.path}`;
+  const canonicalUrl = `https://www.zivaspa.online${route.path}`;
   const ogImg = route.ogImage
-    ? `https://zivaspa.online${route.ogImage.startsWith('/') ? '' : '/'}${route.ogImage}`
-    : 'https://zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg';
+    ? `https://www.zivaspa.online${route.ogImage.startsWith('/') ? '' : '/'}${route.ogImage}`
+    : 'https://www.zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg';
 
   let html = baseIndexHtml;
 
@@ -339,17 +339,17 @@ staticRoutes.forEach((route) => {
   const pageGraph = [
     {
       '@type': ['DaySpa', 'HealthAndBeautyBusiness', 'LocalBusiness'],
-      '@id': 'https://zivaspa.online/#localbusiness',
+      '@id': 'https://www.zivaspa.online/#localbusiness',
       name: 'Ziva Spa',
       alternateName: ['Ziva Spa Karol Bagh', 'Ziva Spa New Delhi', 'Ziva Luxury Wellness Sanctuary'],
       image: [
-        'https://zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg',
-        'https://zivaspa.online/images/spa_interior_reception_1794307114314.jpg',
-        'https://zivaspa.online/images/couple_spa_suite_1794307113115.jpg',
-        'https://zivaspa.online/ziva_spa_logo.jpg',
+        'https://www.zivaspa.online/images/hero_luxury_spa_sanctuary_1794307111404.jpg',
+        'https://www.zivaspa.online/images/spa_interior_reception_1794307114314.jpg',
+        'https://www.zivaspa.online/images/couple_spa_suite_1794307113115.jpg',
+        'https://www.zivaspa.online/ziva_spa_logo.jpg',
       ],
-      logo: 'https://zivaspa.online/ziva_spa_logo.jpg',
-      url: 'https://zivaspa.online/',
+      logo: 'https://www.zivaspa.online/ziva_spa_logo.jpg',
+      url: 'https://www.zivaspa.online/',
       telephone: '+919661207931',
       priceRange: '₹₹₹',
       description: 'Premier luxury spa and wellness sanctuary on Arya Samaj Road, Opposite Gaffar Market, Karol Bagh, New Delhi. Offering certified Swedish, Deep Tissue, Balinese, Ayurvedic massage therapies, body scrubs, hydrotherapy, and private couple suites.',
@@ -399,12 +399,12 @@ staticRoutes.forEach((route) => {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://zivaspa.online/#website',
-      url: 'https://zivaspa.online/',
+      '@id': 'https://www.zivaspa.online/#website',
+      url: 'https://www.zivaspa.online/',
       name: 'Ziva Spa',
       description: 'Luxury Spa and Wellness Sanctuary in Karol Bagh, New Delhi',
       publisher: {
-        '@id': 'https://zivaspa.online/#localbusiness',
+        '@id': 'https://www.zivaspa.online/#localbusiness',
       },
     },
     {
@@ -414,7 +414,7 @@ staticRoutes.forEach((route) => {
       name: route.title,
       description: route.description,
       isPartOf: {
-        '@id': 'https://zivaspa.online/#website',
+        '@id': 'https://www.zivaspa.online/#website',
       },
       ...(breadcrumbSchema ? { breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` } } : {}),
     },
@@ -431,9 +431,9 @@ staticRoutes.forEach((route) => {
       serviceType: route.serviceData.name,
       name: `${route.serviceData.name} in Karol Bagh, New Delhi`,
       description: route.serviceData.desc,
-      image: `https://zivaspa.online${route.serviceData.image}`,
+      image: `https://www.zivaspa.online${route.serviceData.image}`,
       provider: {
-        '@id': 'https://zivaspa.online/#localbusiness',
+        '@id': 'https://www.zivaspa.online/#localbusiness',
       },
       areaServed: [
         { '@type': 'AdministrativeArea', name: 'Karol Bagh' },

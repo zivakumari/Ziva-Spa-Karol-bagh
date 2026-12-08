@@ -14,7 +14,7 @@ export const FaqPage: React.FC = () => {
     '@graph': [
       {
         '@type': 'FAQPage',
-        '@id': 'https://zivaspa.online/faq#faq',
+        '@id': 'https://www.zivaspa.online/faq#faq',
         mainEntity: FAQS.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -26,10 +26,10 @@ export const FaqPage: React.FC = () => {
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://zivaspa.online/faq#breadcrumb',
+        '@id': 'https://www.zivaspa.online/faq#breadcrumb',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://zivaspa.online/' },
-          { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://zivaspa.online/faq' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zivaspa.online/' },
+          { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://www.zivaspa.online/faq' },
         ],
       },
     ],

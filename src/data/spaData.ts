@@ -23,7 +23,7 @@ export const BUSINESS_INFO = {
   whatsappUrl: 'https://wa.me/919661207931?text=Hello%20Ziva%20Spa,%20I%20would%20like%20to%20know%20more%20about%20your%20spa%20services%20and%20booking%20availability.',
   email: 'concierge@zivaspa.online',
   bookingEmail: 'appointments@zivaspa.online',
-  website: 'https://zivaspa.online/',
+  website: 'https://www.zivaspa.online/',
   hours: 'Open 24/7 (24 Hours / 7 Days a Week)',
   hoursShort: 'Open 24/7',
   coordinates: {

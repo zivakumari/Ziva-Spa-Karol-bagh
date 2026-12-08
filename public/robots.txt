@@ -3,4 +3,4 @@ Allow: /
 Disallow: /my-bookings
 
 # Sitemaps
-Sitemap: https://zivaspa.online/sitemap.xml
+Sitemap: https://www.zivaspa.online/sitemap.xml
